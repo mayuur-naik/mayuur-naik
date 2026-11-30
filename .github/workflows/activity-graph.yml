@@ -1,0 +1,40 @@
+name: Update Activity Graph
+
+on:
+  schedule:
+    # Runs once every day at midnight UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Activity Graph SVG
+        uses: Ashutosh00710/github-readme-activity-graph@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: mayuur-naik
+          BG_COLOR: "161616"
+          COLOR: "F6EFE0"
+          LINE: "8FB89A"
+          POINT: "e0782a"
+          AREA: "true"
+          AREA_COLOR: "8FB89A"
+          TITLE_COLOR: "F6EFE0"
+          HIDE_BORDER: "true"
+          CUSTOM_TITLE: "Contribution Graph"
+          OUTPUT_PATH: "assets/activity-graph.svg"
+
+      - name: Commit updated graph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-graph.svg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update activity graph" && git push)
