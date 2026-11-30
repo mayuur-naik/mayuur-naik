@@ -55,7 +55,7 @@
 
   <br />
 
-  <img src="assets/activity-graph.svg" width="100%" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayuur-naik&bg_color=00000000&color=F6EFE0&line=8FB89A&point=e0782a&area=true&area_color=8FB89A&title_color=F6EFE0&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" />
 
 </div>
 
