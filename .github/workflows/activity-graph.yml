@@ -2,7 +2,6 @@ name: Update Activity Graph
 
 on:
   schedule:
-    # Runs once every day at midnight UTC
     - cron: "0 0 * * *"
   workflow_dispatch:
 
@@ -15,22 +14,87 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate Activity Graph SVG
-        uses: Ashutosh00710/github-readme-activity-graph@main
+      - name: Generate Contribution Graph SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
           USERNAME: mayuur-naik
-          BG_COLOR: "161616"
-          COLOR: "F6EFE0"
-          LINE: "8FB89A"
-          POINT: "e0782a"
-          AREA: "true"
-          AREA_COLOR: "8FB89A"
-          TITLE_COLOR: "F6EFE0"
-          HIDE_BORDER: "true"
-          CUSTOM_TITLE: "Contribution Graph"
-          OUTPUT_PATH: "assets/activity-graph.svg"
+        run: |
+          python3 - << 'EOF'
+          import os, json, urllib.request
+
+          token = os.environ["GITHUB_TOKEN"]
+          user = os.environ["USERNAME"]
+
+          query = """
+          query($userName:String!) {
+            user(login: $userName){
+              contributionsCollection {
+                contributionCalendar {
+                  weeks {
+                    contributionDays {
+                      contributionCount
+                      date
+                    }
+                  }
+                }
+              }
+            }
+          }
+          """
+
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"userName": user}}).encode(),
+              headers={"Authorization": f"bearer {token}", "Content-Type": "application/json"}
+          )
+          data = json.loads(urllib.request.urlopen(req).read().decode())
+          weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"][-31:]
+
+          days = [d for w in weeks for d in w["contributionDays"]][-31:]
+          counts = [d["contributionCount"] for d in days]
+          dates = [d["date"][5:] for d in days]
+          max_c = max(counts) if max(counts) > 0 else 1
+
+          w, h, pad_x, pad_y = 820, 240, 45, 45
+          plot_w, plot_h = w - pad_x * 2, h - pad_y * 2
+
+          pts = []
+          for i, c in enumerate(counts):
+              x = pad_x + (i / (len(counts) - 1)) * plot_w
+              y = pad_y + plot_h - (c / max_c) * plot_h
+              pts.append((x, y, c, dates[i]))
+
+          line_d = "M " + " L ".join(f"{x:.1f},{y:.1f}" for x, y, _, _ in pts)
+          area_d = f"{line_d} L {pts[-1][0]:.1f},{pad_y + plot_h} L {pts[0][0]:.1f},{pad_y + plot_h} Z"
+
+          circles = "\n".join(
+              f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="#e0782a" />'
+              for x, y, _, _ in pts
+          )
+          x_labels = "\n".join(
+              f'<text x="{pts[i][0]:.1f}" y="{h - 14}" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">{pts[i][3]}</text>'
+              for i in range(0, len(pts), 5)
+          )
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">
+            <defs>
+              <linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#8FB89A" stop-opacity="0.35"/>
+                <stop offset="100%" stop-color="#8FB89A" stop-opacity="0.0"/>
+              </linearGradient>
+            </defs>
+            <text x="{w/2}" y="24" fill="#F6EFE0" font-size="14" font-weight="bold" font-family="sans-serif" text-anchor="middle">Contribution Graph (Last 31 Days)</text>
+            <line x1="{pad_x}" y1="{pad_y + plot_h}" x2="{w - pad_x}" y2="{pad_y + plot_h}" stroke="#2a2a2a" stroke-width="1"/>
+            <path d="{area_d}" fill="url(#grad)"/>
+            <path d="{line_d}" fill="none" stroke="#8FB89A" stroke-width="2.5" stroke-linejoin="round"/>
+            {circles}
+            {x_labels}
+          </svg>'''
+
+          os.makedirs("assets", exist_ok=True)
+          with open("assets/activity-graph.svg", "w") as f:
+              f.write(svg)
+          EOF
 
       - name: Commit updated graph
         run: |
