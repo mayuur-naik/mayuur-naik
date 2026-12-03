@@ -20,7 +20,7 @@
     <td>
       <h2>About me</h2>
       <p><b>Mayur Naik</b>, 18, Bengaluru, India.</p>
-      <p>Interested in <b>Cloud Computing</b> and <b>Big Data</b>. fan of <b>Linux</b> and <b>Open Source</b>.</p>
+      <p>Interested in <b>Cloud Computing</b> and <b>Big Data</b>. Fan of <b>Linux</b> and <b>Open Source</b>.</p>
       <p>Always learning, tinkering in the terminal, and building scalable things.</p>
     </td>
     <td width="140" align="center">
@@ -49,6 +49,23 @@
 
 <div align="center">
 
+<h2><img src="https://cdn.simpleicons.org/lastdotfm/F6EFE0" width="32" height="32" alt="" /> Last.fm</h2>
+
+  <a href="https://www.last.fm/user/mayur_naik">
+    <img src="https://img.shields.io/badge/-mayur__naik-161616?style=flat&logo=lastdotfm&logoColor=e0782a&labelColor=161616" alt="mayur_naik" />
+  </a>
+  <br /><br />
+  <a href="https://www.last.fm/user/mayur_naik">
+    <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=mayur_naik&count=3&bg_color=161616&text_color=F6EFE0&artist_color=8FB89A&accent_color=e0782a&header=0&profile=off&width=380&radius=8" alt="Last.fm recently played" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="assets/pencil-divider.svg" width="100%" alt="" />
+</div>
+
+<div align="center">
+
 ### Statistics
 
   <img src="https://streak-stats.demolab.com?user=mayuur-naik&hide_border=true&background=00000000&stroke=2a2a2a&ring=e0782a&fire=8FB89A&currStreakLabel=e0782a&sideLabels=F6EFE0&dates=9a958b&currStreakNum=F6EFE0&sideNums=F6EFE0" alt="GitHub streak" />
@@ -56,6 +73,7 @@
   <br />
 
   <img src="https://github-readme-activity-graph-pearl-three.vercel.app/graph?username=mayuur-naik&bg_color=00000000&color=F6EFE0&line=8FB89A&point=e0782a&area=true&area_color=8FB89A&title_color=F6EFE0&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" />
+
 </div>
 
 <div align="center">
