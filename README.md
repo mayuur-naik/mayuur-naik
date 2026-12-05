@@ -68,7 +68,7 @@
 
 ### Statistics
 
-  <img src="https://streak-stats.demolab.com?user=mayuur-naik&hide_border=true&background=00000000&stroke=2a2a2a&ring=e0782a&fire=8FB89A&currStreakLabel=e0782a&sideLabels=F6EFE0&dates=9a958b&currStreakNum=F6EFE0&sideNums=F6EFE0" alt="GitHub streak" />
+  <img src="https://api-seven-xi-63.vercel.app?user=mayuur-naik&hide_border=true&background=00000000&stroke=2a2a2a&ring=e0782a&fire=8FB89A&currStreakLabel=e0782a&sideLabels=F6EFE0&dates=9a958b&currStreakNum=F6EFE0&sideNums=F6EFE0" alt="GitHub streak" />
 
   <br />
 
