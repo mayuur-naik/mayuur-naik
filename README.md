@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/new-banner.svg" width="100%" alt="sunset" />
+  <img src="assets/new-banner.svg" width="100%" alt="sunsetsvg" />
 
   <a href="https://github.com/mayuur-naik"><img src="https://img.shields.io/badge/-mayuur--naik-161616?style=flat&logo=github&logoColor=e0782a" alt="GitHub" /></a>
   <a href="https://mayur.qzz.io"><img src="https://img.shields.io/badge/-Website-161616?style=flat&logo=safari&logoColor=e0782a" alt="Website" /></a>
