@@ -7,8 +7,8 @@
   </defs>
   <text x="410.0" y="24" fill="#F6EFE0" font-size="14" font-weight="bold" font-family="sans-serif" text-anchor="middle">Contribution Graph (Last 31 Days)</text>
   <line x1="45" y1="195" x2="775" y2="195" stroke="#2a2a2a" stroke-width="1"/>
-  <path d="M 45.0,195.0 L 69.3,195.0 L 93.7,195.0 L 118.0,195.0 L 142.3,195.0 L 166.7,195.0 L 191.0,195.0 L 215.3,195.0 L 239.7,172.5 L 264.0,195.0 L 288.3,172.5 L 312.7,195.0 L 337.0,187.5 L 361.3,195.0 L 385.7,172.5 L 410.0,195.0 L 434.3,172.5 L 458.7,187.5 L 483.0,180.0 L 507.3,45.0 L 531.7,187.5 L 556.0,172.5 L 580.3,180.0 L 604.7,127.5 L 629.0,180.0 L 653.3,180.0 L 677.7,172.5 L 702.0,180.0 L 726.3,157.5 L 750.7,180.0 L 775.0,195.0 L 775.0,195 L 45.0,195 Z" fill="url(#grad)"/>
-  <path d="M 45.0,195.0 L 69.3,195.0 L 93.7,195.0 L 118.0,195.0 L 142.3,195.0 L 166.7,195.0 L 191.0,195.0 L 215.3,195.0 L 239.7,172.5 L 264.0,195.0 L 288.3,172.5 L 312.7,195.0 L 337.0,187.5 L 361.3,195.0 L 385.7,172.5 L 410.0,195.0 L 434.3,172.5 L 458.7,187.5 L 483.0,180.0 L 507.3,45.0 L 531.7,187.5 L 556.0,172.5 L 580.3,180.0 L 604.7,127.5 L 629.0,180.0 L 653.3,180.0 L 677.7,172.5 L 702.0,180.0 L 726.3,157.5 L 750.7,180.0 L 775.0,195.0" fill="none" stroke="#8FB89A" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 45.0,195.0 L 69.3,195.0 L 93.7,195.0 L 118.0,195.0 L 142.3,195.0 L 166.7,195.0 L 191.0,195.0 L 215.3,172.5 L 239.7,195.0 L 264.0,172.5 L 288.3,195.0 L 312.7,187.5 L 337.0,195.0 L 361.3,172.5 L 385.7,195.0 L 410.0,172.5 L 434.3,187.5 L 458.7,180.0 L 483.0,45.0 L 507.3,187.5 L 531.7,172.5 L 556.0,180.0 L 580.3,127.5 L 604.7,180.0 L 629.0,180.0 L 653.3,172.5 L 677.7,180.0 L 702.0,157.5 L 726.3,180.0 L 750.7,195.0 L 775.0,180.0 L 775.0,195 L 45.0,195 Z" fill="url(#grad)"/>
+  <path d="M 45.0,195.0 L 69.3,195.0 L 93.7,195.0 L 118.0,195.0 L 142.3,195.0 L 166.7,195.0 L 191.0,195.0 L 215.3,172.5 L 239.7,195.0 L 264.0,172.5 L 288.3,195.0 L 312.7,187.5 L 337.0,195.0 L 361.3,172.5 L 385.7,195.0 L 410.0,172.5 L 434.3,187.5 L 458.7,180.0 L 483.0,45.0 L 507.3,187.5 L 531.7,172.5 L 556.0,180.0 L 580.3,127.5 L 604.7,180.0 L 629.0,180.0 L 653.3,172.5 L 677.7,180.0 L 702.0,157.5 L 726.3,180.0 L 750.7,195.0 L 775.0,180.0" fill="none" stroke="#8FB89A" stroke-width="2.5" stroke-linejoin="round"/>
   <circle cx="45.0" cy="195.0" r="3.5" fill="#e0782a" />
 <circle cx="69.3" cy="195.0" r="3.5" fill="#e0782a" />
 <circle cx="93.7" cy="195.0" r="3.5" fill="#e0782a" />
@@ -16,35 +16,35 @@
 <circle cx="142.3" cy="195.0" r="3.5" fill="#e0782a" />
 <circle cx="166.7" cy="195.0" r="3.5" fill="#e0782a" />
 <circle cx="191.0" cy="195.0" r="3.5" fill="#e0782a" />
-<circle cx="215.3" cy="195.0" r="3.5" fill="#e0782a" />
-<circle cx="239.7" cy="172.5" r="3.5" fill="#e0782a" />
-<circle cx="264.0" cy="195.0" r="3.5" fill="#e0782a" />
-<circle cx="288.3" cy="172.5" r="3.5" fill="#e0782a" />
-<circle cx="312.7" cy="195.0" r="3.5" fill="#e0782a" />
-<circle cx="337.0" cy="187.5" r="3.5" fill="#e0782a" />
-<circle cx="361.3" cy="195.0" r="3.5" fill="#e0782a" />
-<circle cx="385.7" cy="172.5" r="3.5" fill="#e0782a" />
-<circle cx="410.0" cy="195.0" r="3.5" fill="#e0782a" />
-<circle cx="434.3" cy="172.5" r="3.5" fill="#e0782a" />
-<circle cx="458.7" cy="187.5" r="3.5" fill="#e0782a" />
-<circle cx="483.0" cy="180.0" r="3.5" fill="#e0782a" />
-<circle cx="507.3" cy="45.0" r="3.5" fill="#e0782a" />
-<circle cx="531.7" cy="187.5" r="3.5" fill="#e0782a" />
-<circle cx="556.0" cy="172.5" r="3.5" fill="#e0782a" />
-<circle cx="580.3" cy="180.0" r="3.5" fill="#e0782a" />
-<circle cx="604.7" cy="127.5" r="3.5" fill="#e0782a" />
+<circle cx="215.3" cy="172.5" r="3.5" fill="#e0782a" />
+<circle cx="239.7" cy="195.0" r="3.5" fill="#e0782a" />
+<circle cx="264.0" cy="172.5" r="3.5" fill="#e0782a" />
+<circle cx="288.3" cy="195.0" r="3.5" fill="#e0782a" />
+<circle cx="312.7" cy="187.5" r="3.5" fill="#e0782a" />
+<circle cx="337.0" cy="195.0" r="3.5" fill="#e0782a" />
+<circle cx="361.3" cy="172.5" r="3.5" fill="#e0782a" />
+<circle cx="385.7" cy="195.0" r="3.5" fill="#e0782a" />
+<circle cx="410.0" cy="172.5" r="3.5" fill="#e0782a" />
+<circle cx="434.3" cy="187.5" r="3.5" fill="#e0782a" />
+<circle cx="458.7" cy="180.0" r="3.5" fill="#e0782a" />
+<circle cx="483.0" cy="45.0" r="3.5" fill="#e0782a" />
+<circle cx="507.3" cy="187.5" r="3.5" fill="#e0782a" />
+<circle cx="531.7" cy="172.5" r="3.5" fill="#e0782a" />
+<circle cx="556.0" cy="180.0" r="3.5" fill="#e0782a" />
+<circle cx="580.3" cy="127.5" r="3.5" fill="#e0782a" />
+<circle cx="604.7" cy="180.0" r="3.5" fill="#e0782a" />
 <circle cx="629.0" cy="180.0" r="3.5" fill="#e0782a" />
-<circle cx="653.3" cy="180.0" r="3.5" fill="#e0782a" />
-<circle cx="677.7" cy="172.5" r="3.5" fill="#e0782a" />
-<circle cx="702.0" cy="180.0" r="3.5" fill="#e0782a" />
-<circle cx="726.3" cy="157.5" r="3.5" fill="#e0782a" />
-<circle cx="750.7" cy="180.0" r="3.5" fill="#e0782a" />
-<circle cx="775.0" cy="195.0" r="3.5" fill="#e0782a" />
-  <text x="45.0" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-07</text>
-<text x="166.7" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-12</text>
-<text x="288.3" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-17</text>
-<text x="410.0" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-22</text>
-<text x="531.7" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-27</text>
-<text x="653.3" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">12-02</text>
-<text x="775.0" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">12-07</text>
+<circle cx="653.3" cy="172.5" r="3.5" fill="#e0782a" />
+<circle cx="677.7" cy="180.0" r="3.5" fill="#e0782a" />
+<circle cx="702.0" cy="157.5" r="3.5" fill="#e0782a" />
+<circle cx="726.3" cy="180.0" r="3.5" fill="#e0782a" />
+<circle cx="750.7" cy="195.0" r="3.5" fill="#e0782a" />
+<circle cx="775.0" cy="180.0" r="3.5" fill="#e0782a" />
+  <text x="45.0" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-08</text>
+<text x="166.7" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-13</text>
+<text x="288.3" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-18</text>
+<text x="410.0" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-23</text>
+<text x="531.7" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">11-28</text>
+<text x="653.3" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">12-03</text>
+<text x="775.0" y="226" fill="#9a958b" font-size="10" font-family="sans-serif" text-anchor="middle">12-08</text>
 </svg>
